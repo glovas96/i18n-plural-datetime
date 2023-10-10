@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Intl plural & datetime</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <h1>Intl API</h1>
+      <label class="row">
+        locale
+        <select id="locale">
+          <option value="en">en</option>
+          <option value="ru">ru</option>
+          <option value="ar">ar</option>
+        </select>
+      </label>
+      <label class="row">
+        items count
+        <input id="count" type="number" min="0" max="10" value="3" />
+      </label>
+      <section>
+        <h2>PluralRules</h2>
+        <p id="plural-out"></p>
+      </section>
+      <section>
+        <h2>ListFormat</h2>
+        <p id="list-out"></p>
+      </section>
+      <section>
+        <h2>DateTimeFormat</h2>
+        <p id="date-out"></p>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
